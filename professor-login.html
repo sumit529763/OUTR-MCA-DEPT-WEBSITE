@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professor Login | OUTR MCA</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+  <div class="auth-topbar"><div class="container"><span>Odisha University of Technology and Research</span><span>Master of Computer Applications</span></div></div>
+  <header class="auth-header"><div class="container"><a class="auth-brand" href="index.html"><img src="images/outr-logo.png" alt="OUTR logo" onerror="this.style.display='none'"><span>OUTR · MCA Portal</span></a><a class="back-link" href="index.html">← Back to website</a></div></header>
+  <main class="auth-main">
+    <section class="auth-aside"><span class="auth-kicker">Faculty Portal</span><h1>Good to see you.</h1><p>Sign in to access the MCA faculty area and academic resources.</p><ul><li>Faculty-focused information</li><li>Academic resources</li><li>MCA programme updates</li></ul></section>
+    <section class="auth-form-wrap"><h2>Professor Login</h2><p class="auth-subtitle">Use the account created for the demo portal.</p>
+      <div class="role-switch"><a class="role-option" href="student-login.html">Student</a><a class="role-option active" href="professor-login.html">Professor</a></div>
+      <form id="login-form"><input type="hidden" name="role" value="professor"><div class="field"><label for="email">Official email address</label><input id="email" name="email" type="email" placeholder="name@outr.ac.in" autocomplete="username" required></div><div class="field"><label for="password">Password</label><input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required></div><button class="auth-button" type="submit">Login as Professor</button><div id="auth-message" class="auth-message" role="status"></div></form>
+      <p class="auth-foot">First time here? <a href="register.html?role=professor">Create a professor account</a></p>
+      <div class="auth-note">Demo portal only: professor accounts are not verified against OUTR records. Do not use your university password or sensitive credentials.</div>
+    </section>
+  </main>
+  <footer class="auth-footer">© <span id="year"></span> Odisha University of Technology and Research · MCA</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script><script src="auth.js"></script>
+</body>
+</html>

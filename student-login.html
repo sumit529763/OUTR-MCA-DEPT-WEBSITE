@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Login | OUTR MCA</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+  <div class="auth-topbar"><div class="container"><span>Odisha University of Technology and Research</span><span>Master of Computer Applications</span></div></div>
+  <header class="auth-header"><div class="container"><a class="auth-brand" href="index.html"><img src="images/outr-logo.png" alt="OUTR logo" onerror="this.style.display='none'"><span>OUTR · MCA Portal</span></a><a class="back-link" href="index.html">← Back to website</a></div></header>
+  <main class="auth-main">
+    <section class="auth-aside"><span class="auth-kicker">Student Portal</span><h1>Welcome back.</h1><p>Sign in to access the MCA student area and programme resources.</p><ul><li>Student-focused updates</li><li>Academic resources</li><li>Programme information</li></ul></section>
+    <section class="auth-form-wrap"><h2>Student Login</h2><p class="auth-subtitle">Enter the details used when you registered.</p>
+      <div class="role-switch"><a class="role-option active" href="student-login.html">Student</a><a class="role-option" href="professor-login.html">Professor</a></div>
+      <form id="login-form"><input type="hidden" name="role" value="student"><div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="username" required></div><div class="field"><label for="password">Password</label><input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required></div><button class="auth-button" type="submit">Login as Student</button><div id="auth-message" class="auth-message" role="status"></div></form>
+      <p class="auth-foot">New to the portal? <a href="register.html?role=student">Create a student account</a></p>
+      <div class="auth-note">Demo portal only: accounts are stored in this browser. Do not use your university password or any sensitive credentials.</div>
+    </section>
+  </main>
+  <footer class="auth-footer">© <span id="year"></span> Odisha University of Technology and Research · MCA</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script><script src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account | OUTR MCA</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+  <div class="auth-topbar"><div class="container"><span>Odisha University of Technology and Research</span><span>Master of Computer Applications</span></div></div>
+  <header class="auth-header"><div class="container"><a class="auth-brand" href="index.html"><img src="images/outr-logo.png" alt="OUTR logo" onerror="this.style.display='none'"><span>OUTR · MCA Portal</span></a><a class="back-link" href="index.html">← Back to website</a></div></header>
+  <main class="auth-main">
+    <section class="auth-aside"><span class="auth-kicker">MCA Portal Registration</span><h1>Create your account.</h1><p>Choose the account type that matches your role in the MCA programme.</p><ul><li>Use a valid email address</li><li>Enter your roll number or faculty ID</li><li>Create a unique demo password</li></ul></section>
+    <section class="auth-form-wrap"><h2>Register</h2><p class="auth-subtitle">Fill in the details below to create a demo portal account.</p>
+      <div class="role-switch"><button type="button" class="role-option active" data-role-choice="student">MCA Student</button><button type="button" class="role-option" data-role-choice="professor">Professor</button></div>
+      <form id="register-form"><input type="hidden" id="account-role" name="role" value="student"><div class="form-grid">
+        <div class="field full"><label for="full-name">Full name</label><input id="full-name" name="fullName" type="text" placeholder="Enter your full name" autocomplete="name" required></div>
+        <div class="field full"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+        <div class="field full"><label id="identity-label" for="identity-number">Student Roll Number</label><input id="identity-number" name="identity" type="text" placeholder="Enter your roll number" required></div>
+        <div class="field"><label for="password">Password</label><input id="password" name="password" type="password" minlength="8" placeholder="At least 8 characters" autocomplete="new-password" required></div>
+        <div class="field"><label for="confirm-password">Confirm password</label><input id="confirm-password" name="confirmPassword" type="password" minlength="8" placeholder="Re-enter password" autocomplete="new-password" required></div>
+      </div><button class="auth-button" type="submit">Create Account</button><div id="auth-message" class="auth-message" role="status"></div></form>
+      <p class="auth-foot">Already registered? <a href="student-login.html">Student login</a> · <a href="professor-login.html">Professor login</a></p>
+      <div class="auth-note">Demo registration only. This page does not verify student roll numbers, faculty IDs or university email addresses. Do not use a real university password.</div>
+    </section>
+  </main>
+  <footer class="auth-footer">© <span id="year"></span> Odisha University of Technology and Research · MCA</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script><script src="auth.js"></script>
+</body>
+</html>

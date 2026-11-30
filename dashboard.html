@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Dashboard | OUTR MCA</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body id="dashboard-page">
+  <div class="auth-topbar"><div class="container"><span>Odisha University of Technology and Research</span><span>Master of Computer Applications</span></div></div>
+  <header class="auth-header"><div class="container"><a class="auth-brand" href="index.html"><img src="images/outr-logo.png" alt="OUTR logo" onerror="this.style.display='none'"><span>OUTR · MCA Portal</span></a><a class="back-link" href="index.html">Main website</a></div></header>
+  <main class="dashboard-main"><span class="auth-kicker">MCA Portal</span><h1>Welcome, <span id="welcome-name">User</span></h1><p class="auth-subtitle">You are signed in to the local demo portal.</p><div class="dashboard-card"><p><strong>Account type:</strong> <span id="account-type"></span></p><p><strong>Email:</strong> <span id="account-email"></span></p><p><strong>Roll number / Faculty ID:</strong> <span id="account-id"></span></p></div><p>This is a starter dashboard. Student and faculty features can be added after connecting a secure backend and verifying university accounts.</p><div class="dashboard-actions"><a href="index.html" class="secondary">Back to MCA website</a><button id="logout-button" type="button">Log out</button></div><div class="auth-note">Demo session only. This dashboard does not provide access to official university systems.</div></main>
+  <footer class="auth-footer">© <span id="year"></span> Odisha University of Technology and Research · MCA</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script><script src="auth.js"></script>
+</body>
+</html>

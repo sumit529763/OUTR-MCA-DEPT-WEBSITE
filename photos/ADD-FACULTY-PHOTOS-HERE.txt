@@ -1,0 +1,1 @@
+Optional: add faculty photos using the exact filenames listed in data.js.
